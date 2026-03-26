@@ -8,3 +8,4 @@ Welcome to the CS321-GroupProject wiki!
 Our system will be a store inventory management app. The user will be able to interact with the menus to see information about their store inventory such as logistics involving what items are selling the most and least, as well as a store inventory to keep track of their items, and an alerts page.
 
 
+<img width="1536" height="1024" alt="collective storyboard" src="https://github.com/user-attachments/assets/9179ea22-2aa3-44e5-a087-8465f1c42f84" />

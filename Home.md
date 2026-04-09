@@ -1,7 +1,7 @@
 Welcome to the CS321-GroupProject wiki!
 
 ### Use Case Diagram
-<img width="884" height="545" alt="image" src="https://github.com/user-attachments/assets/9f60e3d3-53ca-45ad-96da-a4f503db280f" />
+![newest uml](https://github.com/user-attachments/assets/8796419f-95e7-4b91-aae0-b1ef24d531b4)
 
 Steps for use case of viewing source:
 Steps for viewing inventory use case:

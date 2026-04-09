@@ -1,4 +1,5 @@
 
+
 Welcome to the CS321-GroupProject wiki!
 
 ### Use Case Diagram
@@ -22,7 +23,17 @@ Slide 3:
 
 Once on the inventory page, the store owner will be able to 
 view the product name, price, and quantity of all of the items that they have in their store.
-In order to get a description of an item, they can click on a button to the right of the item's display row.
+In order to get a description of an item, they can click on a button to the right of the item's display row, which looks like a pen.
+
+slide 4:
+<img width="489" height="269" alt="Screenshot 2026-04-08 214505" src="https://github.com/user-attachments/assets/af4210ca-fe31-41f1-99ef-0452db46cfcd" />
+Once the description button has been clicked, the store owner will see an image of the item, as well as a description of the item. Also, there is also a display of the current quantity and buttons that will be used by the store owner to account for stales and restock once coded in later stages of the project.
+
+Slide 5:
+<img width="488" height="272" alt="image" src="https://github.com/user-attachments/assets/2a02e0fb-acda-49da-967a-3f0faa73ab16" />
+
+With this app, now the store owner can keep track of their inventory in one page, without having to worry about losing track of it.
+
 
 
 

@@ -13,7 +13,20 @@ Without the software, the store owner has a hard time keeping track of supplies,
 Slide 2:
 
 <img width="482" height="268" alt="Screenshot 2026-04-08 214159" src="https://github.com/user-attachments/assets/cd986a77-34e6-4f6e-83ba-a97556977ff7" />
-With our app, the storeowner can click on the “Inventory” button in order to go to the inventory display where they can keep track of their store’s inventory.
+
+Within our app, the storeowner can click on the “Inventory” button in order to go to the inventory display where they can keep track of their store’s inventory.
+
+Slide 3:
+
+<img width="482" height="290" alt="Screenshot 2026-04-08 214327" src="https://github.com/user-attachments/assets/3cd393c9-93db-4156-8455-6c2c421fea10" />
+
+Once on the inventory page, the store owner will be able to 
+view the product name, price, and quantity of all of the items that they have in their store.
+In order to get a description of an item, they can click on a button to the right of the item's display row.
+
+
+
+old storyboard:
 
 
 <img width="1700" height="1000" alt="collective storyboard" src="https://github.com/user-attachments/assets/9179ea22-2aa3-44e5-a087-8465f1c42f84" />

@@ -9,6 +9,7 @@ Our system will be a store inventory management app. The user will be able to in
 ![newest uml](https://github.com/user-attachments/assets/8796419f-95e7-4b91-aae0-b1ef24d531b4)
 
 Revised Use case diagram sprint 1:
+
 For this use case diagram, we have put all of the actions under the yellow inventory management box. Additionally, we have added the view inventory use case to the use case diagram, as well as a description of the view inventory feature, which is further described here: https://github.com/kenzie-leckenby/CS321-GroupProject/issues/7
 
 

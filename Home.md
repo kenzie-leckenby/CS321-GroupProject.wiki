@@ -39,4 +39,4 @@ Problems/Challenges we experienced in the creation of the MVP
 - Two versions of the project were created and we had to chose an MVP only one person created
 - There was a challenge with the json implementation for the items shown in the inventory because you can't dynamically update it on the website which made all the item quantities static.
 - Setting up the page routing setup to be a dynamic page which would create the page and pull the information for the page from the json which is based on some URL code
-- When using the technology, there was a problem with the servers for the website occasionally crashing.
+- When using/showcasing our product, there was a problem with the servers for the website occasionally crashing.

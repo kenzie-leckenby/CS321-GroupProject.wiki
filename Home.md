@@ -2,13 +2,15 @@
 
 Welcome to the CS321-GroupProject wiki!
 
+Our system will be a store inventory management app. The user will be able to interact with the menus to see information about their store inventory such as logistics involving what items are selling the most and least, as well as a store inventory to keep track of their items, and an alerts page.
+
+
 ### Use Case Diagram
 ![newest uml](https://github.com/user-attachments/assets/8796419f-95e7-4b91-aae0-b1ef24d531b4)
 
 Revised Use case diagram sprint 1:
 For this use case diagram, we have put all of the actions under the yellow inventory management box. Additionally, we have added the view inventory use case to the use case diagram, as well as a description of the view inventory feature. 
 
-Our system will be a store inventory management app. The user will be able to interact with the menus to see information about their store inventory such as logistics involving what items are selling the most and least, as well as a store inventory to keep track of their items, and an alerts page.
 
 
 <img width="487" height="277" alt="Screenshot 2026-04-08 212906" src="https://github.com/user-attachments/assets/907cac55-1d8d-4409-bb66-c84431ad8095" />

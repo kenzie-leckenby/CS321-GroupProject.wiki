@@ -35,6 +35,7 @@ With this app, now the store owner can keep track of their inventory in one page
 
 
 Problems/Challenges we experienced in the creation of the MVP
--Several group members had busy schedules, so we were late to create a plan for the MVP.
--This resulted in problems with communication, so two versions of the project were created and we had to chose an MVP only one person created
+- Several group members had busy schedules, so we were late to create a plan for the MVP.
+- Two versions of the project were created and we had to chose an MVP only one person created
+- 
 

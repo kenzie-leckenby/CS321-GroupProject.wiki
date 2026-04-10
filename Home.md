@@ -34,5 +34,7 @@ Once the description button has been clicked, the store owner will see an image 
 With this app, now the store owner can keep track of their inventory in one page, without having to worry about losing track of it.
 
 
-
+Problems we experienced in the creation of the mvp
+-Several group members had busy schedules, so we were late to create a plan for the mvp.
+-This resulted in problems with communication, so two versions of the project were created and we had to chose an mvp only one person created
 

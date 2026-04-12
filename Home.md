@@ -18,8 +18,7 @@ For this use case diagram, we have put all of the actions under the yellow inven
 
 Without the software, the store owner has a hard time keeping track of supplies, often finding that they have run out.
 
-Slide 2:
-
+<img width="436" height="258" alt="Screenshot 2026-04-11 231643" src="https://github.com/user-attachments/assets/b3d98332-0297-44f4-abd1-1abc4696e113" />
 <img width="482" height="268" alt="Screenshot 2026-04-08 214159" src="https://github.com/user-attachments/assets/cd986a77-34e6-4f6e-83ba-a97556977ff7" />
 
 Within our app, the storeowner can click on the “Inventory” button in order to go to the inventory display where they can keep track of their store’s inventory.

@@ -29,7 +29,6 @@ Once on the inventory page, the store owner will be able to
 view the product name, price, and quantity of all of the items that they have in their store.
 In order to get a description of an item, they can click on a button to the right of the item's display row, which looks like a pen.
 
-<img width="489" height="269" alt="Screenshot 2026-04-08 214505" src="https://github.com/user-attachments/assets/af4210ca-fe31-41f1-99ef-0452db46cfcd" />
 <img width="436" height="258" alt="Screenshot 2026-04-11 231643" src="https://github.com/user-attachments/assets/b3d98332-0297-44f4-abd1-1abc4696e113" />
 
 Once the description button has been clicked, the store owner will see an image of the item, as well as a description of the item. Also, there is also a display of the current quantity and buttons that will be used by the store owner to account for stales and restock once coded in later stages of the project.

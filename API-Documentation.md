@@ -1,4 +1,4 @@
-###### Format of JSON returned by API 
+### Format of JSON returned by API 
 ```json
 {
     _id: ObjectId,

@@ -13,7 +13,7 @@ This page is just documentation for the API calls and the routing for those call
 | `PATCH` | `/api/products/[id]/decrement` | Decrement quantity of a product | `Promise <Product>` |
 
 > [!NOTE]
-> Technically speaking it returns a `Document`, but said `Document` can easily (and should) be type-cast to type `Product`.
+> Technically speaking it returns a `Document`, but said document can easily (and should) be type-cast to type `Product`.
 
  Format of document returned by API 
 ```json

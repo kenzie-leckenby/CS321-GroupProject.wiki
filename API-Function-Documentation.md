@@ -130,4 +130,11 @@ Makes an API call to the database and modifies the imageUrl then optionally retu
 setImageUrlProduct({ id: productId, newImageUrl: newImageUrl, onUpdate: (newImageUrl) => setImageUrl(newImageUrl) })
 ```
 
+## Sample Implementations
+```tsx
+<IconButton onClick={() => decrementProduct({id: product._id, onUpdate: (newQuantity) => setQuantity(newQuantity)})}>
+    <RemoveIcon />
+</IconButton>
+```
+
 

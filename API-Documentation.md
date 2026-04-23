@@ -26,4 +26,14 @@ This page is just documentation for the API calls and the routing for those call
     imageUrl: string
 }
 ```
+## API Call Examples
+### `/api/products`
+```tsx
+const res = await fetch('/api/products', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(someProduct)
+});
+const response: Product = res.json();
+```
 

@@ -61,7 +61,7 @@ Makes an API call to the database and modifies the name then optionally returns 
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {string} newName - Value you want to assign to the name of that product.
- * @param {(newName: String) => void} [onUpdate] - Optional return value of the name post update.
+ * @param {(newName: string) => void} [onUpdate] - Optional return value of the name post update.
  */
 setNameProduct({ id, newName, onUpdate: (newName) => setName(newName) })
 ```
@@ -72,7 +72,7 @@ Makes an API call to the database and modifies the description then optionally r
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {string} newDescription - Value you want to assign to the description of that product.
- * @param {(newDescription: String) => void} [onUpdate] - Optional return value of the description post update.
+ * @param {(newDescription: string) => void} [onUpdate] - Optional return value of the description post update.
  */
 setDescriptionProduct({ id, newDescription, onUpdate: (newDescription) => setDescription(newDescription) })
 ```
@@ -103,7 +103,7 @@ Makes an API call to the database and decrements the quantity.
 ```tsx
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
- * @param {(newQuantity: Number) => void} onUpdate - Optional return value of the quantity post update.
+ * @param {(newQuantity: number) => void} onUpdate - Optional return value of the quantity post update.
  */
 decrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
 ```
@@ -125,7 +125,7 @@ Makes an API call to the database and modifies the imageUrl then optionally retu
 /**
  * @param {ObjectId} id - The ObjectId of the product you are trying to modify.
  * @param {string} newImageUrl - Value you want to assign to the imageUrl of that product.
- * @param {(newImageUrl: String) => void} onUpdate - Optional return value of the imageUrl post update.
+ * @param {(newImageUrl: string) => void} onUpdate - Optional return value of the imageUrl post update.
  */
 setImageUrlProduct({ id, newImageUrl, onUpdate: (newImageUrl) => setImageUrl(newImageUrl) })
 ```

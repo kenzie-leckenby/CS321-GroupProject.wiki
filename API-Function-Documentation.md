@@ -11,6 +11,37 @@ For simplicity you should never be directly calling the API in pages, as it can 
 ```tsx
 const [value, setValue] = useState(defaultValue);
 ```
+Also keep in mind that many of these functions are async and promise values, in which case you need to handle them using React's built in `useEffect()`. This is mostly only needed at the start of files for assigning initial states, for example here is a sample implementation placed within the default function,
+```tsx
+const [product, setProduct] = useState<Product | null>(null);
+    
+const [name, setName] = useState('');
+const [description, setDescription] = useState('');
+const [quantity, setQuantity] = useState(0);
+const [price, setPrice] = useState(0);
+const [imageUrl, setImageUrl] = useState('');
+
+// Once product is loaded then we can assign states.
+useEffect(() => {
+    getProduct(id).then((product) => {
+        setProduct(product);
+        setName(product.name);
+        setDescription(product.description);
+        setQuantity(product.quantity);
+        setPrice(product.price);
+        setImageUrl(product.imageUrl);
+    });
+}, []);
+
+// If Product is not loaded return a circular progress indicator to prevent hydration errors.
+if (product === null) return (
+    <Container sx={{display: 'flex', justifyContent: 'center', alignContent: 'center'}}>
+        <CircularProgress />
+    </Container>
+
+);
+```
+React is fairly strict about maintaining a strict server-side and client-side, so any page with async functions will immediately be flagged as server-side. So do make sure to use effects and states where appropriate.  
 \
 All functions shown here can be imported individually using,
 ```tsx

@@ -1,4 +1,4 @@
-### Preface
+## Preface
 For simplicity you should never be directly calling the API in pages, as it can cause issues with pages running on the client, so instead I have provided functions that will call them separately and provide values to be used to update react states so refreshing the page for new database data isn't necessary. The segment of code at the end of the params of each function related to modifying a product is for that state update, and for ease of understanding I have included the implied state update. But individual states will need to be setup per page following the react `useState` format, 
 ```tsx
 const [value, setValue] = useState(defaultValue);
@@ -14,6 +14,22 @@ These functions will return either an object of type `Product` or `Product[]` wh
 ```tsx
 import { Product } from  '@/lib/productInterface';
 ```
+And for posterity said interface looks like so, 
+```tsx
+export interface Product {
+    _id: ObjectId;
+    name: String;
+    price: Number;
+    quantity: Number;
+    description: String;
+    imageUrl: Number;
+}
+```
+For reference, I really can't imagine a situation where you would need to directly import the type for ObjectId, but you can if absolutely needed using,
+```tsx
+import { ObjectId } from 'mongodb';
+```
+But in most cases you should simply pull it from the imported product like so, `productVariable._id`.
 
 ### `getProduct`
 Makes an API call to the database and gets the JSON information of the product at the given id value.
@@ -35,7 +51,7 @@ getAllProducts()
 ```
 
 ## Modifying Products
-Every function here will require the `ObjectId` of the product that you are trying to modify which can be gotten as shown above.
+Every function here will require the `ObjectId` of the product that you are trying to modify which can be gotten as shown above. 
 ### `setNameProduct`
 Makes an API call to the database and modifies the name then optionally returns the new name.
 ```tsx
@@ -62,9 +78,29 @@ setDescriptionProduct({ id, newDescription, onUpdate: (newDescription) => setDes
 Makes an API call to the database and modifies the price then optionally returns the new price.
 ```tsx
 /**
- * @param id - The ObjectId of the product you are trying to modify.
- * @param newPrice - Value you want to assign to the price of that product.
- * @param onUpdate - Optional return value of the price post update.
+ * @param {ObjectId} id - The ObjectId of the product you are trying to modify.
+ * @param {Number} newPrice - Value you want to assign to the price of that product.
+ * @param {(newPrice: Number) => void} [onUpdate] - Optional return value of the price post update.
  */
 setPriceProduct({ id, newPrice, onUpdate: (newPrice) => setPrice(newPrice) })
+```
+
+### `incrementProduct`
+Makes an API call to the database and increments the quantity.
+```tsx
+/**
+ * @param id - The ObjectId of the product you are trying to modify.
+ * @param onUpdate - Optional return value of the quantity post update.
+ */
+incrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
+```
+
+### `decrementProduct`
+Makes an API call to the database and decrements the quantity.
+```tsx
+/**
+ * @param id - The ObjectId of the product you are trying to modify.
+ * @param onUpdate - Optional return value of the quantity post update.
+ */
+decrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
 ```

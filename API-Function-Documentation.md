@@ -4,7 +4,8 @@ Before you can use any of this you will have to add a new file in your root dire
 MONGODB_URI=mongodb+srv://username:password@productdatabase.l2npdq8.mongodb.net/store?appName=ProductDatabase
 NEXT_PUBLIC_BASE_URL=http://localhost:3000
 ```
-(You will have to replace the `username` and `password` with the values I gave you)
+> [!NOTE]
+> You will have to replace the `username` and `password` with the values I gave you
 
 For simplicity you should never be directly calling the API in pages, as it can cause issues with pages running on the client, so instead I have provided functions that will call them separately and provide values to be used to update react states so refreshing the page for new database data isn't necessary. The segment of code at the end of the params of each function related to modifying a product is for that state update, and for ease of understanding I have included the implied state update. But individual states will need to be setup per page following the react `useState` format, 
 ```tsx

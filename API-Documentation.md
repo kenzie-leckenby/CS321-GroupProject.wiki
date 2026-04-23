@@ -29,6 +29,7 @@ This page is just documentation for the API calls and the routing for those call
 ## API Call Examples
 ### `/api/products`
 #### `GET`
+Gets all products currently within the database.
 ```tsx
 const res = await fetch(`/api/products`, {
     cache: 'no-store'
@@ -37,6 +38,7 @@ const response: Product[] = res.json();
 ```
 
 #### `POST`
+Adds a given object of type `Product` to the database.
 ```tsx
 const res = await fetch('/api/products', {
     method: 'POST',
@@ -44,6 +46,12 @@ const res = await fetch('/api/products', {
     body: JSON.stringify(someProduct)
 });
 const response: Product = res.json();
+```
+### `api/products/[id]`
+#### `GET`
+Gets a product in the database based on the id given in the slug.
+```tsx
+
 ```
 
 

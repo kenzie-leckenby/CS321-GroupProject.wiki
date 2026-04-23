@@ -8,6 +8,7 @@ All functions shown here can be imported individually using,
 ```tsx
 import { functionName } from '@/util/productFunctions';
 ```
+And if you want to look at the function code directly you can go here [`productFunctions.tsx`](https://github.com/kenzie-leckenby/CS321-GroupProject/blob/main/util/productFunctions.tsx).
 
 ## Getting Product Information
 These functions will return either an object of type `Product` or `Product[]` which, if needed, can be imported as so,

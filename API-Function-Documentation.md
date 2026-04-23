@@ -45,7 +45,7 @@ Makes an API call to the database and adds the new Product.
 createProduct(product)
 ```
 > [!NOTE]
-> When creating a new product you will have to pass a custom object
+> When creating a new product you will have to either pass a custom object or create an inline object. An example for both mentioned methods are below.
 > ```tsx
 > const newProduct: NewProduct = {
 >    name: 'Sprite',
@@ -54,6 +54,15 @@ createProduct(product)
 >    description: 'Crisp and cold',
 >    imageUrl: 'https://example.com/sprite.png'
 > }
+> ```
+> ```tsx
+> await createProduct({
+>     name: 'Sprite',
+>     price: 2.99,
+>     quantity: 10,
+>     description: 'Crisp and cold',
+>     imageUrl: 'https://example.com/sprite.png'
+> });
 > ```
 
 ### `deleteProduct`

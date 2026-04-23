@@ -103,7 +103,7 @@ Makes an API call to the database and modifies the price then optionally returns
 ```tsx
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
- * @param {Number} newPrice - Value you want to assign to the price of that product.
+ * @param {number} newPrice - Value you want to assign to the price of that product.
  * @param {(newPrice: number) => void} [onUpdate] - Optional return value of the price post update.
  */
 setPriceProduct({ id: productId, newPrice: newPrice, onUpdate: (newPrice) => setPrice(newPrice) })
@@ -134,7 +134,7 @@ Makes an API call to the database and modifies the quantity then optionally retu
 ```tsx
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
- * @param {Number} newQuantity - Value you want to assign to the quantity of that product.
+ * @param {number} newQuantity - Value you want to assign to the quantity of that product.
  * @param {(newQuantity: number) => void} onUpdate - Optional return value of the quantity post update.
  */
 setQuantityProduct({ id: productId, newQuantity: newQuantity, onUpdate: (newQuantity) => setQuantity(newQuantity) }) {

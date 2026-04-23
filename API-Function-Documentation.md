@@ -25,7 +25,7 @@ import { Product } from  '@/lib/productInterface';
 And for posterity said interface looks like so, 
 ```tsx
 export interface Product {
-    _id: string;
+    _id?: string;
     name: string;
     price: number;
     quantity: number;
@@ -33,15 +33,35 @@ export interface Product {
     imageUrl: string;
 }
 ```
+> **Note:** The `_id` field is only listed as optional for the case of creating a new Product to be added to the database.
+
+### `createProduct`
+Makes an API call to the database and adds the new Product.
+```tsx
+/**
+ * @param {Product} product - The object of type `Product` that you want to add to the database.
+ * @returns an object, of type `Product`, which contains the new Product (with _id)
+ */
+createProduct(product)
+```
+
+### `deleteProduct`
+```tsx
+Makes an API call to the database and removes the desired product.
+/**
+ * @param {string} id - The ObjectId of the product you are trying to delete.
+ */
+deleteProduct(id)
+```
 
 ### `getProduct`
 Makes an API call to the database and gets the JSON information of the product at the given id value.
 ```tsx
 /**
- * @param id - The ObjectId of the product you are trying to get.
+ * @param {string} id - The ObjectId of the product you are trying to get.
  * @returns an object, of type `Product`, which contains the desired product's information.
  */
-getProduct({ id })
+getProduct(id)
 ```
 
 ### `getAllProducts`

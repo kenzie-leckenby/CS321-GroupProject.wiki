@@ -18,7 +18,7 @@ import { functionName } from '@/util/productFunctions';
 ```
 And if you want to look at the function code directly you can go here [`productFunctions.tsx`](https://github.com/kenzie-leckenby/CS321-GroupProject/blob/main/util/productFunctions.tsx).
 
-## Getting Product Information
+## Creating, Deleting, and Getting Products
 These functions will return either an object of type `Product` or `Product[]` which, if needed, can be imported as so,
 ```tsx
 import { Product } from  '@/lib/productInterface';

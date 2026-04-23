@@ -3,9 +3,39 @@ For simplicity you should never be directly calling the API in pages, as it can 
 ```tsx
 const [value, setValue] = useState(defaultValue);
 ```
+\
+All functions shown here can be imported individually using,
+```tsx
+import { functionName } from '@/util/productFunctions';
+```
 
+## Getting Product Information
+These functions will return either an object of type `Product` or `Product[]` which, if needed, can be imported as so,
+```tsx
+import { Product } from  '@/lib/productInterface';
+```
 
+### `getProduct`
+Makes an API call to the database and gets the JSON information of the product at the given id value.
+```tsx
+/**
+ * @param id - The ObjectId of the product you are trying to get.
+ * @returns an object, of type `Product`, which contains the desired product's information.
+ */
+getProduct({ id })
+```
 
+### `getAllProducts`
+Makes an API call to the database and gets the JSON information of every product.
+```tsx
+/**
+ * @returns an array of objects, of type `Product`, which contains the product's information.
+ */
+getAllProducts()
+```
+
+## Modifying Products
+Every function here will require the `ObjectId` of the product that you are trying to modify which can be gotten as shown above.
 ### `setNameProduct`
 Makes an API call to the database and modifies the name then optionally returns the new name.
 ```tsx

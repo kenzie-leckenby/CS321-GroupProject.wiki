@@ -25,12 +25,12 @@ import { Product } from  '@/lib/productInterface';
 And for posterity said interface looks like so, 
 ```tsx
 export interface Product {
-    _id: String;
-    name: String;
+    _id: string;
+    name: string;
     price: Number;
     quantity: Number;
-    description: String;
-    imageUrl: Number;
+    description: string;
+    imageUrl: string;
 }
 ```
 
@@ -59,8 +59,8 @@ Every function here will require the `ObjectId` of the product that you are tryi
 Makes an API call to the database and modifies the name then optionally returns the new name.
 ```tsx
 /**
- * @param {String} id - The ObjectId of the product you are trying to modify.
- * @param {String} newName - Value you want to assign to the name of that product.
+ * @param {string} id - The ObjectId of the product you are trying to modify.
+ * @param {string} newName - Value you want to assign to the name of that product.
  * @param {(newName: String) => void} [onUpdate] - Optional return value of the name post update.
  */
 setNameProduct({ id, newName, onUpdate: (newName) => setName(newName) })
@@ -70,8 +70,8 @@ setNameProduct({ id, newName, onUpdate: (newName) => setName(newName) })
 Makes an API call to the database and modifies the description then optionally returns the new description.
 ```tsx
 /**
- * @param {String} id - The ObjectId of the product you are trying to modify.
- * @param {String} newDescription - Value you want to assign to the description of that product.
+ * @param {string} id - The ObjectId of the product you are trying to modify.
+ * @param {string} newDescription - Value you want to assign to the description of that product.
  * @param {(newDescription: String) => void} [onUpdate] - Optional return value of the description post update.
  */
 setDescriptionProduct({ id, newDescription, onUpdate: (newDescription) => setDescription(newDescription) })
@@ -81,7 +81,7 @@ setDescriptionProduct({ id, newDescription, onUpdate: (newDescription) => setDes
 Makes an API call to the database and modifies the price then optionally returns the new price.
 ```tsx
 /**
- * @param {String} id - The ObjectId of the product you are trying to modify.
+ * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {Number} newPrice - Value you want to assign to the price of that product.
  * @param {(newPrice: Number) => void} [onUpdate] - Optional return value of the price post update.
  */
@@ -92,7 +92,7 @@ setPriceProduct({ id, newPrice, onUpdate: (newPrice) => setPrice(newPrice) })
 Makes an API call to the database and increments the quantity.
 ```tsx
 /**
- * @param {String} id - The ObjectId of the product you are trying to modify.
+ * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {(newQuantity: Number) => void} onUpdate - Optional return value of the quantity post update.
  */
 incrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
@@ -102,7 +102,7 @@ incrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
 Makes an API call to the database and decrements the quantity.
 ```tsx
 /**
- * @param {String} id - The ObjectId of the product you are trying to modify.
+ * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {(newQuantity: Number) => void} onUpdate - Optional return value of the quantity post update.
  */
 decrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
@@ -112,7 +112,7 @@ decrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
 Makes an API call to the database and modifies the quantity then optionally returns the new quantity.
 ```tsx
 /**
- * @param {String} id - The ObjectId of the product you are trying to modify.
+ * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {Number} newQuantity - Value you want to assign to the quantity of that product.
  * @param {(newQuantity: Number) => void} onUpdate - Optional return value of the quantity post update.
  */
@@ -124,7 +124,7 @@ Makes an API call to the database and modifies the imageUrl then optionally retu
 ```tsx
 /**
  * @param {ObjectId} id - The ObjectId of the product you are trying to modify.
- * @param {String} newImageUrl - Value you want to assign to the imageUrl of that product.
+ * @param {string} newImageUrl - Value you want to assign to the imageUrl of that product.
  * @param {(newImageUrl: String) => void} onUpdate - Optional return value of the imageUrl post update.
  */
 setImageUrlProduct({ id, newImageUrl, onUpdate: (newImageUrl) => setImageUrl(newImageUrl) })

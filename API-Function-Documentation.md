@@ -26,7 +26,7 @@ import { Product } from  '@/lib/productInterface';
 And for posterity said interface looks like so, 
 ```tsx
 export interface Product {
-    _id?: string;
+    _id: string;
     name: string;
     price: number;
     quantity: number;
@@ -34,18 +34,27 @@ export interface Product {
     imageUrl: string;
 }
 ```
-> [!NOTE]
-> The `_id` field is only listed as optional for the case of creating a new Product to be added to the database.
 
 ### `createProduct`
 Makes an API call to the database and adds the new Product.
 ```tsx
 /**
- * @param {Product} product - The object of type `Product` that you want to add to the database.
+ * @param {Omit<Product, '_id'>} product - The object of type `Product` that you want to add to the database.
  * @returns an object, of type `Product`, which contains the new Product (with _id)
  */
 createProduct(product)
 ```
+> [!NOTE]
+> When creating a new product you will have to pass a custom object
+> ```tsx
+> const newProduct: NewProduct = {
+>    name: 'Sprite',
+>    price: 2.99,
+>    quantity: 10,
+>    description: 'Crisp and cold',
+>    imageUrl: 'https://example.com/sprite.png'
+> }
+> ```
 
 ### `deleteProduct`
 ```tsx

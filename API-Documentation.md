@@ -28,6 +28,15 @@ This page is just documentation for the API calls and the routing for those call
 ```
 ## API Call Examples
 ### `/api/products`
+#### `GET`
+```tsx
+const res = await fetch(`/api/products`, {
+    cache: 'no-store'
+});
+const response: Product[] = res.json();
+```
+
+#### `POST`
 ```tsx
 const res = await fetch('/api/products', {
     method: 'POST',
@@ -36,4 +45,5 @@ const res = await fetch('/api/products', {
 });
 const response: Product = res.json();
 ```
+
 

@@ -1,1 +1,0 @@
-[`productFunctions.tsx`](https://github.com/kenzie-leckenby/CS321-GroupProject/blob/main/util/productFunctions.tsx)

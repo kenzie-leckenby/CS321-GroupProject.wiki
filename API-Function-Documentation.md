@@ -33,7 +33,8 @@ export interface Product {
     imageUrl: string;
 }
 ```
-> **Note:** The `_id` field is only listed as optional for the case of creating a new Product to be added to the database.
+> [!NOTE]
+> The `_id` field is only listed as optional for the case of creating a new Product to be added to the database.
 
 ### `createProduct`
 Makes an API call to the database and adds the new Product.

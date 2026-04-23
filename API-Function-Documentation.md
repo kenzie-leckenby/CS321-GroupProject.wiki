@@ -27,8 +27,8 @@ And for posterity said interface looks like so,
 export interface Product {
     _id: string;
     name: string;
-    price: Number;
-    quantity: Number;
+    price: number;
+    quantity: number;
     description: string;
     imageUrl: string;
 }
@@ -83,7 +83,7 @@ Makes an API call to the database and modifies the price then optionally returns
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {Number} newPrice - Value you want to assign to the price of that product.
- * @param {(newPrice: Number) => void} [onUpdate] - Optional return value of the price post update.
+ * @param {(newPrice: number) => void} [onUpdate] - Optional return value of the price post update.
  */
 setPriceProduct({ id, newPrice, onUpdate: (newPrice) => setPrice(newPrice) })
 ```
@@ -93,7 +93,7 @@ Makes an API call to the database and increments the quantity.
 ```tsx
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
- * @param {(newQuantity: Number) => void} onUpdate - Optional return value of the quantity post update.
+ * @param {(newQuantity: number) => void} onUpdate - Optional return value of the quantity post update.
  */
 incrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
 ```
@@ -114,7 +114,7 @@ Makes an API call to the database and modifies the quantity then optionally retu
 /**
  * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {Number} newQuantity - Value you want to assign to the quantity of that product.
- * @param {(newQuantity: Number) => void} onUpdate - Optional return value of the quantity post update.
+ * @param {(newQuantity: number) => void} onUpdate - Optional return value of the quantity post update.
  */
 setQuantityProduct({ id, newQuantity, onUpdate: (newQuantity) => setQuantity(newQuantity) }) {
 ```

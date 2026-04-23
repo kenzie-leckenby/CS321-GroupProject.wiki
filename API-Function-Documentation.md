@@ -19,12 +19,14 @@ setNameProduct({ id, newName, onUpdate: (newName) => setName(newName) })
 
 ### `setDescriptionProduct`
 Makes an API call to the database and modifies the description then optionally returns the new description.
+```tsx
 /**
  * @param {ObjectId} id - The ObjectId of the product you are trying to modify.
  * @param {String} newDescription - Value you want to assign to the description of that product.
  * @param {(newDescription: String) => void} [onUpdate] - Optional return value of the description post update.
  */
 setDescriptionProduct({ id, newDescription, onUpdate: (newDescription) => setDescription(newDescription) })
+```
 
 ### `setPriceProduct`
 Makes an API call to the database and modifies the price then optionally returns the new price.

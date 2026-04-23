@@ -123,7 +123,7 @@ setQuantityProduct({ id: productId, newQuantity: newQuantity, onUpdate: (newQuan
 Makes an API call to the database and modifies the imageUrl then optionally returns the new imageUrl.
 ```tsx
 /**
- * @param {ObjectId} id - The ObjectId of the product you are trying to modify.
+ * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {string} newImageUrl - Value you want to assign to the imageUrl of that product.
  * @param {(newImageUrl: string) => void} onUpdate - Optional return value of the imageUrl post update.
  */

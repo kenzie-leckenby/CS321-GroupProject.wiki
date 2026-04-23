@@ -29,7 +29,7 @@ For reference, I really can't imagine a situation where you would need to direct
 ```tsx
 import { ObjectId } from 'mongodb';
 ```
-But in most cases you should simply pull it from the imported product like so, `productVariable._id`.
+But in most cases you should simply pull it from the imported product.
 
 ### `getProduct`
 Makes an API call to the database and gets the JSON information of the product at the given id value.

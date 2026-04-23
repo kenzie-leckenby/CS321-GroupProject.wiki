@@ -12,15 +12,18 @@ This page is just documentation for the API calls and the routing for those call
 | `PATCH` | `/api/products/[id]/increment` | Increment quantity of a product | `Promise <Product>` |
 | `PATCH` | `/api/products/[id]/decrement` | Decrement quantity of a product | `Promise <Product>` |
 
- Format of JSON returned by API 
+> [!NOTE]
+> Technically speaking it returns a `Document`, but said `Document` can easily (and should) be type-cast to type `Product`.
+
+ Format of document returned by API 
 ```json
 {
-    _id: ObjectId,
-    name: String,
-    price: Number,
-    quantity: Number,
-    description: String,
-    imageUrl: String
+    _id: string,
+    name: string,
+    price: number,
+    quantity: number,
+    description: string,
+    imageUrl: string
 }
 ```
 

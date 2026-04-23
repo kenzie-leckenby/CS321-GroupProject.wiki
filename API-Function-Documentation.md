@@ -63,7 +63,7 @@ Makes an API call to the database and modifies the name then optionally returns 
  * @param {string} newName - Value you want to assign to the name of that product.
  * @param {(newName: string) => void} [onUpdate] - Optional return value of the name post update.
  */
-setNameProduct({ id, newName, onUpdate: (newName) => setName(newName) })
+setNameProduct({ id: productId, newName: newName, onUpdate: (newName) => setName(newName) })
 ```
 
 ### `setDescriptionProduct`
@@ -74,7 +74,7 @@ Makes an API call to the database and modifies the description then optionally r
  * @param {string} newDescription - Value you want to assign to the description of that product.
  * @param {(newDescription: string) => void} [onUpdate] - Optional return value of the description post update.
  */
-setDescriptionProduct({ id, newDescription, onUpdate: (newDescription) => setDescription(newDescription) })
+setDescriptionProduct({ id: productId, newDescription: newDescription, onUpdate: (newDescription) => setDescription(newDescription) })
 ```
 
 ### `setPriceProduct`
@@ -85,7 +85,7 @@ Makes an API call to the database and modifies the price then optionally returns
  * @param {Number} newPrice - Value you want to assign to the price of that product.
  * @param {(newPrice: number) => void} [onUpdate] - Optional return value of the price post update.
  */
-setPriceProduct({ id, newPrice, onUpdate: (newPrice) => setPrice(newPrice) })
+setPriceProduct({ id: productId, newPrice: newPrice, onUpdate: (newPrice) => setPrice(newPrice) })
 ```
 
 ### `incrementProduct`
@@ -95,7 +95,7 @@ Makes an API call to the database and increments the quantity.
  * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {(newQuantity: number) => void} onUpdate - Optional return value of the quantity post update.
  */
-incrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
+incrementProduct({ id: productId, onUpdate: (newQuantity) => setQuantity(newQuantity) })
 ```
 
 ### `decrementProduct`
@@ -105,7 +105,7 @@ Makes an API call to the database and decrements the quantity.
  * @param {string} id - The ObjectId of the product you are trying to modify.
  * @param {(newQuantity: number) => void} onUpdate - Optional return value of the quantity post update.
  */
-decrementProduct({ id, onUpdate: (newQuantity) => setQuantity(newQuantity) })
+decrementProduct({ id: productId, onUpdate: (newQuantity) => setQuantity(newQuantity) })
 ```
 
 ### `setQuantityProduct`
@@ -116,7 +116,7 @@ Makes an API call to the database and modifies the quantity then optionally retu
  * @param {Number} newQuantity - Value you want to assign to the quantity of that product.
  * @param {(newQuantity: number) => void} onUpdate - Optional return value of the quantity post update.
  */
-setQuantityProduct({ id, newQuantity, onUpdate: (newQuantity) => setQuantity(newQuantity) }) {
+setQuantityProduct({ id: productId, newQuantity: newQuantity, onUpdate: (newQuantity) => setQuantity(newQuantity) }) {
 ```
 
 ### `setImageUrl`
@@ -127,7 +127,7 @@ Makes an API call to the database and modifies the imageUrl then optionally retu
  * @param {string} newImageUrl - Value you want to assign to the imageUrl of that product.
  * @param {(newImageUrl: string) => void} onUpdate - Optional return value of the imageUrl post update.
  */
-setImageUrlProduct({ id, newImageUrl, onUpdate: (newImageUrl) => setImageUrl(newImageUrl) })
+setImageUrlProduct({ id: productId, newImageUrl: newImageUrl, onUpdate: (newImageUrl) => setImageUrl(newImageUrl) })
 ```
 
 

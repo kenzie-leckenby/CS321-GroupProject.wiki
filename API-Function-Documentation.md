@@ -1,7 +1,7 @@
 ## Preface
 Before you can use any of this you will have to add a new file in your root directory called `.env.local` which contains the following lines,
 ```env
-MONGODB_URI=mongodb+srv://username:password@productdatabase.l2npdq8.mongodb.net/store?appName=ProductDatabase
+MONGODB_DIRECTURI=mongodb://username:password@ac-xizvu92-shard-00-00.l2npdq8.mongodb.net:27017,ac-xizvu92-shard-00-01.l2npdq8.mongodb.net:27017,ac-xizvu92-shard-00-02.l2npdq8.mongodb.net:27017/store?authSource=admin&tls=true&appName=ProductDatabase
 NEXT_PUBLIC_BASE_URL=http://localhost:3000
 ```
 > [!NOTE]

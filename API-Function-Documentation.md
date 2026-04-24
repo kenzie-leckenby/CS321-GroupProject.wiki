@@ -7,7 +7,7 @@ NEXT_PUBLIC_BASE_URL=http://localhost:3000
 > [!NOTE]
 > You will have to replace the `username` and `password` with the values I gave you
 
-Afterwords you will likely have to refresh your cache with the command below in your vscode 
+Afterwords you will likely have to refresh your cache with the command below in your terminal.
 ```bash
 Remove-Item -Recurse -Force .next
 ```

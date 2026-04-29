@@ -7,11 +7,21 @@
 
 
 # Contributions and Design Decisions
+Work was assigned and split up among members in a zoom call for several different features for our Inventory Management Page.
 
+Phil: Implemented the feature to edit an existing item's description, 
+
+Will: Implemented the feature to increment and decrement price and quantity for an existing item.
+
+Kenzie: Implemented the database for our product so information and item changes can be saved.
+
+Iqra: Implemented the Alerts and Logistics Pages for future features.
+
+Keshav: Implemented the Add Item button to create new items for the inventory list.
 
 
 # Software Reused
 
 
 
-# In Class Demo/Presentation
+# In Class Demo/Presentation Slides

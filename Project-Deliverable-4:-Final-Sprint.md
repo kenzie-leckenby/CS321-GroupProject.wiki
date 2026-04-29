@@ -9,7 +9,7 @@ The programing language, platforms, and database used for our project was JavaSc
 # Contributions and Design Decisions
 Work was assigned and split up among members in a zoom call for several different features for our Inventory Management Page.
 
-Phil: Implemented the feature to edit an existing item's description, 
+Phil: Implemented the feature to edit an existing item's description, organized meeting times with members for discussions, helped members absent from meetings and after class discussions catch up and know what they need to do.
 
 Will: Implemented the feature to increment and decrement price and quantity for an existing item.
 

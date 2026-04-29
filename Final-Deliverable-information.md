@@ -8,3 +8,11 @@
 
 
 
+
+
+
+
+**Issues with this project**
+Difficulty getting everyone to connect to the database-eventually we revealed that we needed to do a mongo directuri line in the local env folder
+Difficulties finding out how to convert a text field into numerical input was an issue, solved by figuring out that parseFloat was used by java script
+Additionally difficulty with modifying price, until it was realised that the code for setting the price actually effected the description

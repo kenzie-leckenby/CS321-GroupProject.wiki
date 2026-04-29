@@ -1,4 +1,5 @@
 **Will Seibert Diagrams**
+-Will Seibert was assigned to code the set price feature
 
 1.Class Diagram
 

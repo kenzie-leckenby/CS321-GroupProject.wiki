@@ -3,7 +3,7 @@
 
 
 # Technology Used
-
+The programing language, platforms, and database used for our project was JavaScript, JS React, Mongodb with addition resources and reference info being Material UI Library, 
 
 
 # Contributions and Design Decisions

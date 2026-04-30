@@ -48,6 +48,8 @@ To do any of the functions for editing the item, you need to go the edit item pa
 <img width="1025" height="669" alt="11a56883-54a1-439d-92a7-98663afb8d70" src="https://github.com/user-attachments/assets/71f0d31a-cee1-4a17-9264-515bb1885dcc" />
 
 4.
+<img width="709" height="1224" alt="1c180354-e5a3-4797-b0f3-fc4e25402fa8" src="https://github.com/user-attachments/assets/ffe32f12-7388-490f-801f-9fe7aa35cfad" />
+
 
 
 

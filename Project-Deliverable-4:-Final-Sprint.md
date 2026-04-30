@@ -23,8 +23,10 @@ Keshav: Implemented the Add Item button to create new items for the inventory li
 # Software Reused
 
 
-
 # In Class Demo/Presentation Slides
 
+[Final Presentation slide.pptx](https://github.com/user-attachments/files/27226156/Final.Presentation.slide.pptx)
 
-[Slide for Project 3 Notes.pptx](https://github.com/user-attachments/files/27226080/Slide.for.Project.3.Notes.pptx)
+
+
+

@@ -1,5 +1,6 @@
 # Change Log
-The previous JSON folder was replaced with Mongodb. Features to modify description, name, and price were added.
+The previous JSON folder was replaced with Mongodb. Features to modify description, name, and price as well as quantity.
+We added an add button, which we changed from early imagining to create a blank product to make the user fill out most of the fields.
 
 
 # Technology Used
@@ -21,6 +22,19 @@ Keshav: Implemented the Add Item button to create new items for the inventory li
 
 
 # Software Reused
+
+Looked up as this stack overflow:
+
+https://stackoverflow.com/questions/21278234/does-parsedouble-exist-in-javascript
+
+https://stackoverflow.com/questions/36604943/how-do-i-convert-a-jtextfield-string-to-a-double
+
+
+-I was able to learn that parseFloat should be used to get a float from the textbox so that I could have the user manually enter
+
+
+
+
 
 
 # In Class Demo/Presentation Slides

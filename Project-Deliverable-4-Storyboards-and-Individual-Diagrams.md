@@ -60,6 +60,11 @@ To do any of the functions for editing the item, you need to go the edit item pa
 
 
 # Kenzie's Diagrams
+1.
+<img width="863" height="379" alt="image" src="https://github.com/user-attachments/assets/8f36d912-56a3-4c84-8fbf-38b266651809" />
+
+2.
+<img width="692" height="365" alt="image" src="https://github.com/user-attachments/assets/e74d84da-60a8-4085-9a9e-cc67b6ded7d5" />
 
 
 

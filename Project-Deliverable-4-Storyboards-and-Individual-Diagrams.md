@@ -4,7 +4,7 @@ Overall Deliverable 4 Storyboard:
 
 
 
-**Will Seibert Diagrams**
+# **Will Seibert's Diagrams**
 
 -Will Seibert was assigned to code the set price feature
 
@@ -36,6 +36,19 @@ in order to interact with the inventory functions you need to click on the app a
 The database provides the inventory for the app.
 When you add something to the app, that modifies the database.
 To do any of the functions for editing the item, you need to go the edit item page. Editing the item requires changes to the database.
+
+# Phil's Diagrams
+
+
+# Iqra's Diagrams
+
+
+# Keshav's Diagrams
+
+
+# Kenzie's Diagrams
+
+
 
 **Issues with this project**
 

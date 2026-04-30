@@ -3,7 +3,7 @@ The previous JSON folder was replaced with Mongodb. Features to modify descripti
 
 
 # Technology Used
-The programing language, platforms, and database used for our project was JavaScript, JS React, Mongodb with addition resources and reference info being Material UI Library, 
+The programing language, platforms, and database used for our project was JavaScript, JS React, Mongodb with addition resources and reference info being Material UI Library, Stack Overflow, and Shopify for a template for our website.
 
 
 # Contributions and Design Decisions

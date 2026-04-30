@@ -29,13 +29,28 @@ https://stackoverflow.com/questions/21278234/does-parsedouble-exist-in-javascrip
 
 https://stackoverflow.com/questions/36604943/how-do-i-convert-a-jtextfield-string-to-a-double
 
+https://stackoverflow.com/questions/72915359/how-do-i-make-the-user-input-a-double
 
--I was able to learn that parseFloat should be used to get a float from the textbox so that I could have the user manually enter
-
-
-
+https://stackoverflow.com/questions/36604943/how-do-i-convert-a-jtextfield-string-to-a-double
 
 
+-From these Stack Overflow posts, I was able to learn that parseFloat should be used to get a float from the textbox so that I could have the user manually enter
+
+
+https://www.youtube.com/watch?v=JkzI5aMtNDk
+
+I looked at this tutorial to find out how to get user input but ended up not using it as I could use Kenzie's textbox as a model for how to get user input when I realized how I could convert the string to a float.
+
+https://stackoverflow.com/questions/65058598/nextjs-cors-issue
+
+this was from a failed attempt at troubleshooting errors with the database and setup.
+
+
+https://stackoverflow.com/questions/11173971/commits-not-showing-up-on-github
+failed attempt to learn how github app worked, learned mainly through trial and error.
+
+
+We reused material UI templates such as buttons and textfields. This was useful as it provided an easy way to react buttons and textfields
 
 # In Class Demo/Presentation Slides
 

@@ -26,6 +26,16 @@ Overall Deliverable 4 Storyboard:
 
 <img width="433" height="363" alt="addpart2" src="https://github.com/user-attachments/assets/22169a72-75ed-4ad1-b7ef-10dba91f3833" />
 
+4.Use Case diagram
+
+
+<img width="480" height="443" alt="IMG_3532" src="https://github.com/user-attachments/assets/ace76cef-1eeb-465e-945f-6cb82ec44db4" />
+
+explanation:
+in order to interact with the inventory functions you need to click on the app and then the inventory button.
+The database provides the inventory for the app.
+When you add something to the app, that modifies the database.
+To do any of the functions for editing the item, you need to go the edit item page. Editing the item requires changes to the database.
 
 **Issues with this project**
 

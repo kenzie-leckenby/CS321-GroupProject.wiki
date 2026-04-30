@@ -1,6 +1,6 @@
 
 
-UI features:
+**UI features:**
 
 add button
 
@@ -14,7 +14,8 @@ increase quantity
 
 decrease quantity
 
-Business Logic
+**Business Logic:**
+
 -Api calls sent new data to the database
 
 examples
@@ -33,7 +34,6 @@ decrease quantity
 -incremented/decremented the quantity value for the product, respectively
 
 
-Database:
+**Database:**
 
 Mongodb database (with item product)
-product item

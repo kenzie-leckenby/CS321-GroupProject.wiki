@@ -52,7 +52,18 @@ To do any of the functions for editing the item, you need to go the edit item pa
 
 
 # Iqra's Diagrams
-
+1. Layered Architecture Diagram
+<img width="1536" height="1024" alt="layered architecture diagram" src="https://github.com/user-attachments/assets/24d95be8-9198-4fcf-8b3c-eb8a96d3d1e2" />
+This diagram illustrates the three tier architecture of the Store Management App. The UI layer (which is the React and MaterialUI) interacsts with the business logic layer (which is Next.jsAPI Routes and Node.js) which in turn communicates with the persistance layer (which is PostgreSQL). It also shows how user actions flow downward through the system and data responses flow upward, maintaining clear separation of concerns.
+2. Conceptual Class Diagram
+<img width="1536" height="1024" alt="conceptual class diagram" src="https://github.com/user-attachments/assets/48df453d-1a33-45b4-a501-f234ec25c456" />
+This diagram models the problem domain of the inventory management app and it identifies the 6 core entities (User, Inventory, Product, Alert, Logistics, and SupplierSystem) and their relationships. It captures how users interact with inventory, how alerts monitor product quantities, and how logistics and suppliers support restocking operations.
+3. Detailed Class Diagram
+<img width="1536" height="1024" alt="detailed class diagram" src="https://github.com/user-attachments/assets/4eaa5b80-4205-4aee-97e6-9b67943ffce3" />
+This diagram represents the implementation level structure of the app. It also includes the UI components (Homepage, InventoryPage, AlertsPage, LogisticsPage), business logic classes (ProductService, AlertService, SupplierSystem), and the persistence layer (Database). It also demonstrates how each class's attributes and methods align with the layered architecture and maintain modular design.
+4. Sequence Diagram
+<img width="1536" height="1024" alt="sequence diagram" src="https://github.com/user-attachments/assets/9f433dd8-a1f0-4cd4-85bc-ce2333c656d2" />
+This diagram visualizes the runtime flow for the "View Inventory" use case. It also traces interactions between the User, HomePage, InventoryPage, ProductService, and Database. The diagram shows how the system retrieves and displays inventory data, and optionally updates quantities when the user clicks the pen icon.
 
 # Keshav's Diagrams
 1.

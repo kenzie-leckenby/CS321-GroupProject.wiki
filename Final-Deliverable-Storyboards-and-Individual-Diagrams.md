@@ -16,7 +16,7 @@ Overall Deliverable 4 Storyboard:
 2. Storyboarding for editing price feature
 
 
-<img width="449" height="352" alt="priceredone" src="https://github.com/user-attachments/assets/1607fea4-c92e-4d77-b70f-032a895944ab" />
+<img width="1407" height="1074" alt="largeprice" src="https://github.com/user-attachments/assets/8e50c62f-a045-42f4-ac7c-8166edd2b4ab" />
 
 
 3.

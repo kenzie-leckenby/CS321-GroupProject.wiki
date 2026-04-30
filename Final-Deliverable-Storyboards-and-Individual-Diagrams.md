@@ -19,8 +19,12 @@ Overall Deliverable 4 Storyboard:
 <img width="449" height="352" alt="priceredone" src="https://github.com/user-attachments/assets/1607fea4-c92e-4d77-b70f-032a895944ab" />
 
 
+3.
+
+<img width="463" height="360" alt="addpart1" src="https://github.com/user-attachments/assets/97b18283-2849-4f52-ae5c-28677699690f" />
 
 
+<img width="433" height="363" alt="addpart2" src="https://github.com/user-attachments/assets/22169a72-75ed-4ad1-b7ef-10dba91f3833" />
 
 
 **Issues with this project**

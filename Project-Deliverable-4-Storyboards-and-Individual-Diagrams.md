@@ -66,6 +66,8 @@ To do any of the functions for editing the item, you need to go the edit item pa
 2.
 <img width="692" height="365" alt="image" src="https://github.com/user-attachments/assets/e74d84da-60a8-4085-9a9e-cc67b6ded7d5" />
 
+3.
+<img width="707" height="323" alt="image" src="https://github.com/user-attachments/assets/93061b14-4bfe-4c0f-aa5e-7865a689f8fd" />
 
 
 **Issues with this project**

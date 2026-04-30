@@ -57,11 +57,21 @@ To do any of the functions for editing the item, you need to go the edit item pa
 
 
 # Keshav's Diagrams
+1.
+<img width="653" height="218" alt="Screenshot 2026-04-30 130833" src="https://github.com/user-attachments/assets/f8f372d6-f176-4062-ad66-091bbc6be79f" />
+2.
+<img width="705" height="271" alt="Screenshot 2026-04-30 131028" src="https://github.com/user-attachments/assets/3a237aa1-3b5b-41ff-ba13-8a76ac178adf" />
+3.
+<img width="1237" height="422" alt="Screenshot 2026-04-30 131118" src="https://github.com/user-attachments/assets/1c6ede85-f399-4888-bc43-b8869c694121" />
+4.
+<img width="1233" height="450" alt="Screenshot 2026-04-30 131245" src="https://github.com/user-attachments/assets/19877e26-71be-4bf6-9fc8-ccb3489bbdd7" />
 
 
 # Kenzie's Diagrams
 1.
-<img width="863" height="379" alt="image" src="https://github.com/user-attachments/assets/8f36d912-56a3-4c84-8fbf-38b266651809" />
+<img width="863" he
+<img width="1237" height="422" alt="Screenshot 2026-04-30 131118" src="https://github.com/user-attachments/assets/e543557d-eac6-402e-8082-0d5e321e57b3" />
+ight="379" alt="image" src="https://github.com/user-attachments/assets/8f36d912-56a3-4c84-8fbf-38b266651809" />
 
 2.
 <img width="692" height="365" alt="image" src="https://github.com/user-attachments/assets/e74d84da-60a8-4085-9a9e-cc67b6ded7d5" />

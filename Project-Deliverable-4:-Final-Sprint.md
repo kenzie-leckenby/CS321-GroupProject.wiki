@@ -1,5 +1,5 @@
 # Change Log
-
+The previous JSON folder was replaced with Mongodb. Features to modify description, name, and price were added.
 
 
 # Technology Used

@@ -54,8 +54,7 @@ We reused material UI templates such as buttons and textfields. This was useful 
 
 # In Class Demo/Presentation Slides
 
-[Final Presentation slide.pptx](https://github.com/user-attachments/files/27226156/Final.Presentation.slide.pptx)
-
+[Final Presentation slide.pptx](https://docs.google.com/presentation/d/1GzJyEvXsvOqtz0zWZdSyvNdFIDt1vF3Fq7BnlL0Wp14/edit?usp=sharing)
 
 
 

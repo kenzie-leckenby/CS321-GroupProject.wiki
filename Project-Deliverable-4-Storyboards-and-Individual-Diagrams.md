@@ -38,6 +38,13 @@ When you add something to the app, that modifies the database.
 To do any of the functions for editing the item, you need to go the edit item page. Editing the item requires changes to the database.
 
 # Phil's Diagrams
+1.
+<img width="1430" height="918" alt="ab26c6e6-c9e9-4663-84b6-cb5f17eda7f8" src="https://github.com/user-attachments/assets/f3f57401-13e9-4087-a442-23e23fb11360" />
+
+2.
+<img width="978" height="1570" alt="040603c0-ee76-445a-bbda-71ef35a43faf" src="https://github.com/user-attachments/assets/ae382141-e5f9-40eb-93b4-b039ae17c61a" />
+
+
 
 
 # Iqra's Diagrams

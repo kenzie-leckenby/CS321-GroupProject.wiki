@@ -37,3 +37,10 @@ decrease quantity
 **Database:**
 
 Mongodb database (with item product)
+
+
+Diagram examples
+
+
+<img width="477" height="630" alt="IMG_3533" src="https://github.com/user-attachments/assets/62f3f51b-a381-496f-82cd-43bd868b8e99" />
+
